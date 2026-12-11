@@ -18,6 +18,8 @@ The objective is to understand SQL Injection vulnerabilities, perform security t
 - Kali Linux
 - SQLMap
 - Web Browser
+- Burpsuite
+- Gobuster
 - Linux Terminal
 
 ## 4. Testing Methodology
